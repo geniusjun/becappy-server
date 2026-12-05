@@ -1,6 +1,6 @@
 # becappy-server
 
-카피바라 캐릭터 캐피와 대화하고, 루틴과 기분을 기록하는 셀프케어 앱 [BeCappy](https://becappy.io)의 API 서버와 백그라운드 워커다. 앱 코드는 [becappy-mobile](https://github.com/geniusjun/becappy-mobile) 저장소에 있다.
+카피바라 캐릭터 캐피와 대화하고, 루틴과 기분을 기록하는 셀프케어 앱 [BeCappy](https://becappy.io)의 서버이다.
 
 Python 3.12, FastAPI, SQLAlchemy(asyncio), PostgreSQL + pgvector, OpenAI API, RevenueCat, FCM.
 
@@ -15,7 +15,7 @@ app/api (라우터)  →  app/services/<도메인>  →  DB
 worker (consumer, tick)  →  app/services/<도메인>
 ```
 
-라우터는 인증과 입력 검증만 하고, 도메인 로직과 트랜잭션 경계는 서비스가 맡는다. 메시지 큐를 따로 두지 않고 PostgreSQL 테이블을 작업 큐로 쓴다.
+라우터는 인증과 입력 검증만 하고, 도메인 로직과 트랜잭션 경계는 서비스가 맡는다.
 
 ## 주요 흐름
 
