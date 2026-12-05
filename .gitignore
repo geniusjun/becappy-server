@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# venv / uv
+.venv/
+venv/
+
+# env / secrets
+.env
+.env.*
+
+# OS
+.DS_Store
+
+# 키파일(서비스 계정 JSON 등)
+secrets/
+
+# 일일 지표 리포트 산출물 (운영 수치 — 커밋 금지)
+reports/
